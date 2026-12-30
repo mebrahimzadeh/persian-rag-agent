@@ -1,0 +1,1206 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "records": [
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1001",
+      "title": "سفارش فروش نمونه 1",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1002",
+      "title": "سفارش فروش نمونه 2",
+      "status": "in_progress",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1003",
+      "title": "سفارش فروش نمونه 3",
+      "status": "done",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1004",
+      "title": "سفارش فروش نمونه 4",
+      "status": "pending",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1005",
+      "title": "سفارش فروش نمونه 5",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1006",
+      "title": "سفارش فروش نمونه 6",
+      "status": "in_progress",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1007",
+      "title": "سفارش فروش نمونه 7",
+      "status": "done",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1008",
+      "title": "سفارش فروش نمونه 8",
+      "status": "pending",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1009",
+      "title": "سفارش فروش نمونه 9",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1010",
+      "title": "سفارش فروش نمونه 10",
+      "status": "in_progress",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1011",
+      "title": "سفارش فروش نمونه 11",
+      "status": "done",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1012",
+      "title": "سفارش فروش نمونه 12",
+      "status": "pending",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1013",
+      "title": "سفارش فروش نمونه 13",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1014",
+      "title": "سفارش فروش نمونه 14",
+      "status": "in_progress",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1015",
+      "title": "سفارش فروش نمونه 15",
+      "status": "done",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1016",
+      "title": "سفارش فروش نمونه 16",
+      "status": "pending",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1017",
+      "title": "سفارش فروش نمونه 17",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1018",
+      "title": "سفارش فروش نمونه 18",
+      "status": "in_progress",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1019",
+      "title": "سفارش فروش نمونه 19",
+      "status": "done",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1020",
+      "title": "سفارش فروش نمونه 20",
+      "status": "pending",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1021",
+      "title": "سفارش فروش نمونه 21",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1022",
+      "title": "سفارش فروش نمونه 22",
+      "status": "in_progress",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1023",
+      "title": "سفارش فروش نمونه 23",
+      "status": "done",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1024",
+      "title": "سفارش فروش نمونه 24",
+      "status": "pending",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "order",
+      "external_ref": "ORD-1025",
+      "title": "سفارش فروش نمونه 25",
+      "status": "open",
+      "owner_role": "employee",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1001",
+      "title": "مشتری سازمانی نمونه 1",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1002",
+      "title": "مشتری سازمانی نمونه 2",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1003",
+      "title": "مشتری سازمانی نمونه 3",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1004",
+      "title": "مشتری سازمانی نمونه 4",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1005",
+      "title": "مشتری سازمانی نمونه 5",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1006",
+      "title": "مشتری سازمانی نمونه 6",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1007",
+      "title": "مشتری سازمانی نمونه 7",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1008",
+      "title": "مشتری سازمانی نمونه 8",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1009",
+      "title": "مشتری سازمانی نمونه 9",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1010",
+      "title": "مشتری سازمانی نمونه 10",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1011",
+      "title": "مشتری سازمانی نمونه 11",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1012",
+      "title": "مشتری سازمانی نمونه 12",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1013",
+      "title": "مشتری سازمانی نمونه 13",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1014",
+      "title": "مشتری سازمانی نمونه 14",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1015",
+      "title": "مشتری سازمانی نمونه 15",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1016",
+      "title": "مشتری سازمانی نمونه 16",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1017",
+      "title": "مشتری سازمانی نمونه 17",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1018",
+      "title": "مشتری سازمانی نمونه 18",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1019",
+      "title": "مشتری سازمانی نمونه 19",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1020",
+      "title": "مشتری سازمانی نمونه 20",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1021",
+      "title": "مشتری سازمانی نمونه 21",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1022",
+      "title": "مشتری سازمانی نمونه 22",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1023",
+      "title": "مشتری سازمانی نمونه 23",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1024",
+      "title": "مشتری سازمانی نمونه 24",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "customer",
+      "external_ref": "CUS-1025",
+      "title": "مشتری سازمانی نمونه 25",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1001",
+      "title": "تیکت پشتیبانی نمونه 1",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1002",
+      "title": "تیکت پشتیبانی نمونه 2",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1003",
+      "title": "تیکت پشتیبانی نمونه 3",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1004",
+      "title": "تیکت پشتیبانی نمونه 4",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1005",
+      "title": "تیکت پشتیبانی نمونه 5",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1006",
+      "title": "تیکت پشتیبانی نمونه 6",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1007",
+      "title": "تیکت پشتیبانی نمونه 7",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1008",
+      "title": "تیکت پشتیبانی نمونه 8",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1009",
+      "title": "تیکت پشتیبانی نمونه 9",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1010",
+      "title": "تیکت پشتیبانی نمونه 10",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1011",
+      "title": "تیکت پشتیبانی نمونه 11",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1012",
+      "title": "تیکت پشتیبانی نمونه 12",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1013",
+      "title": "تیکت پشتیبانی نمونه 13",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1014",
+      "title": "تیکت پشتیبانی نمونه 14",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1015",
+      "title": "تیکت پشتیبانی نمونه 15",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1016",
+      "title": "تیکت پشتیبانی نمونه 16",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1017",
+      "title": "تیکت پشتیبانی نمونه 17",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1018",
+      "title": "تیکت پشتیبانی نمونه 18",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1019",
+      "title": "تیکت پشتیبانی نمونه 19",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1020",
+      "title": "تیکت پشتیبانی نمونه 20",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1021",
+      "title": "تیکت پشتیبانی نمونه 21",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1022",
+      "title": "تیکت پشتیبانی نمونه 22",
+      "status": "in_progress",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1023",
+      "title": "تیکت پشتیبانی نمونه 23",
+      "status": "done",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1024",
+      "title": "تیکت پشتیبانی نمونه 24",
+      "status": "pending",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "ticket",
+      "external_ref": "TKT-1025",
+      "title": "تیکت پشتیبانی نمونه 25",
+      "status": "open",
+      "owner_role": "support",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1001",
+      "title": "دارایی سازمانی نمونه 1",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1002",
+      "title": "دارایی سازمانی نمونه 2",
+      "status": "in_progress",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1003",
+      "title": "دارایی سازمانی نمونه 3",
+      "status": "done",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1004",
+      "title": "دارایی سازمانی نمونه 4",
+      "status": "pending",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1005",
+      "title": "دارایی سازمانی نمونه 5",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1006",
+      "title": "دارایی سازمانی نمونه 6",
+      "status": "in_progress",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1007",
+      "title": "دارایی سازمانی نمونه 7",
+      "status": "done",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1008",
+      "title": "دارایی سازمانی نمونه 8",
+      "status": "pending",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1009",
+      "title": "دارایی سازمانی نمونه 9",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1010",
+      "title": "دارایی سازمانی نمونه 10",
+      "status": "in_progress",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1011",
+      "title": "دارایی سازمانی نمونه 11",
+      "status": "done",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1012",
+      "title": "دارایی سازمانی نمونه 12",
+      "status": "pending",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1013",
+      "title": "دارایی سازمانی نمونه 13",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1014",
+      "title": "دارایی سازمانی نمونه 14",
+      "status": "in_progress",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1015",
+      "title": "دارایی سازمانی نمونه 15",
+      "status": "done",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 1000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1016",
+      "title": "دارایی سازمانی نمونه 16",
+      "status": "pending",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1017",
+      "title": "دارایی سازمانی نمونه 17",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1018",
+      "title": "دارایی سازمانی نمونه 18",
+      "status": "in_progress",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1019",
+      "title": "دارایی سازمانی نمونه 19",
+      "status": "done",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1020",
+      "title": "دارایی سازمانی نمونه 20",
+      "status": "pending",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 2000000,
+        "priority": "low"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1021",
+      "title": "دارایی سازمانی نمونه 21",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1022",
+      "title": "دارایی سازمانی نمونه 22",
+      "status": "in_progress",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1023",
+      "title": "دارایی سازمانی نمونه 23",
+      "status": "done",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 5000000,
+        "priority": "high"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1024",
+      "title": "دارایی سازمانی نمونه 24",
+      "status": "pending",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 10000000,
+        "priority": "normal"
+      }
+    },
+    {
+      "record_type": "asset",
+      "external_ref": "AST-1025",
+      "title": "دارایی سازمانی نمونه 25",
+      "status": "open",
+      "owner_role": "admin",
+      "payload": {
+        "synthetic": true,
+        "amount_toman": 20000000,
+        "priority": "high"
+      }
+    }
+  ]
+}

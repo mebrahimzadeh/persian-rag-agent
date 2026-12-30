@@ -1,0 +1,17 @@
+[project]
+name = "persian-rag-agent"
+version = "0.1.0"
+description = "Persian enterprise RAG/agent demo with hybrid retrieval, ACL, MCP tools and golden-set evaluation (synthetic data)"
+requires-python = ">=3.12"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+
+[tool.ruff.lint]
+ignore = [
+    "B008",   # FastAPI Depends/File/Form in parameter defaults is idiomatic
+    "BLE001", # deliberate broad catch around optional real-LLM call with mock fallback
+    "EXE001", # scripts are run via `python scripts/...`
+    "B023",   # chunking closure is called within the same loop iteration
+]

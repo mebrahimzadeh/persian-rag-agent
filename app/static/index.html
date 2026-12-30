@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ایجنت/RAG فارسی اسناد سازمانی — دموی مصنوعی</title>
+<style>
+  body{font-family:Tahoma,system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+  header{padding:16px 24px;background:#1e293b;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  h1{font-size:18px;margin:0}
+  .badge{background:#334155;border-radius:999px;padding:2px 10px;font-size:12px}
+  nav{display:flex;gap:8px;padding:12px 24px;background:#111c30}
+  nav button,button{background:#2563eb;color:#fff;border:0;border-radius:8px;padding:8px 16px;cursor:pointer}
+  nav button.inactive{background:#334155}
+  main{padding:20px 24px;max-width:1100px;margin:auto}
+  .card{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:16px;margin-bottom:12px}
+  .citation{border-right:4px solid #38bdf8;background:#0b2536}
+  .tool{font-size:13px;color:#93c5fd;direction:ltr;text-align:left}
+  input,select,textarea{background:#0f172a;color:#e2e8f0;border:1px solid #475569;border-radius:8px;padding:9px}
+  #message{width:70%}
+  table{border-collapse:collapse;width:100%;direction:ltr}
+  td,th{border:1px solid #334155;padding:6px 10px;text-align:left;font-size:14px}
+  .ltr{direction:ltr;text-align:left}
+  dialog{background:#1e293b;color:#e2e8f0;border:1px solid #475569;border-radius:12px}
+  .muted{color:#94a3b8;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ایجنت/RAG فارسی اسناد سازمانی</h1>
+  <span class="badge">Synthetic demo data</span>
+  <label>نقش نمایشی:
+    <select id="role">
+      <option value="admin">admin</option>
+      <option value="support">support</option>
+      <option value="employee" selected>employee</option>
+      <option value="viewer">viewer</option>
+    </select>
+  </label>
+  <button id="login">ورود نمایشی</button>
+  <span id="collections" class="muted"></span>
+</header>
+<nav>
+  <button data-tab="chat">چت</button>
+  <button data-tab="documents" class="inactive">اسناد</button>
+  <button data-tab="eval" class="inactive">ارزیابی</button>
+  <button data-tab="metrics" class="inactive">متریک</button>
+</nav>
+<main>
+  <section id="tab-chat">
+    <div id="chat-log"></div>
+    <div class="card">
+      <input id="message" placeholder="سؤال فارسی بپرسید؛ مثلاً: مهلت ثبت درخواست مرخصی سالانه چقدر است؟">
+      <button id="send">ارسال</button>
+      <p class="muted">نمونه‌ها: «سفارش ORD-1001 چه وضعیتی دارد؟» — «محاسبه کن ۱۲ × ۳۵۰» — «یک تیکت پشتیبانی ثبت کن»</p>
+    </div>
+  </section>
+  <section id="tab-documents" hidden>
+    <div class="card">
+      <h3>بارگذاری سند (TXT/MD/PDF/DOCX/XLSX)</h3>
+      <input type="file" id="upload-file">
+      <select id="upload-collection">
+        <option>public-internal</option><option>support-only</option><option>finance-restricted</option>
+      </select>
+      <button id="upload">بارگذاری و نمایه‌سازی</button>
+      <span id="upload-status" class="muted"></span>
+    </div>
+    <div id="documents-list"></div>
+  </section>
+  <section id="tab-eval" hidden>
+    <div class="card">
+      <button id="run-eval">اجرای ارزیابی ۸۰ سؤالی</button>
+      <span class="muted">baseline برداری / hybrid / hybrid+rerank — دادهٔ مصنوعی، LLM ماک</span>
+      <div id="eval-result" style="margin-top:12px"></div>
+    </div>
+  </section>
+  <section id="tab-metrics" hidden>
+    <div class="card"><button id="load-metrics">به‌روزرسانی متریک</button>
+    <div id="metrics-result" style="margin-top:12px"></div></div>
+  </section>
+</main>
+<dialog id="approval-dialog">
+  <h3>تأیید ساخت تیکت</h3>
+  <p id="approval-text"></p>
+  <button id="approve">تأیید و ساخت تیکت</button>
+  <button id="reject" style="background:#b91c1c">رد</button>
+</dialog>
+<script>
+let token = "", pendingApproval = null;
+const $ = id => document.getElementById(id);
+const headers = () => ({"Content-Type":"application/json","Authorization":"Bearer "+token});
+
+async function login(){
+  const r = await fetch("/api/auth/demo-login",{method:"POST",headers:{"Content-Type":"application/json"},
+    body:JSON.stringify({role:$("role").value})});
+  const d = await r.json(); token = d.access_token;
+  $("collections").textContent = "مجموعه‌های مجاز: " + d.allowed_collections.join(", ");
+}
+$("login").onclick = login; login();
+
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.classList.add("inactive"));
+  b.classList.remove("inactive");
+  ["chat","documents","eval","metrics"].forEach(t=>$("tab-"+t).hidden = t!==b.dataset.tab);
+  if(b.dataset.tab==="documents") loadDocuments();
+  if(b.dataset.tab==="metrics") loadMetrics();
+});
+
+function addCard(html, cls="card"){ const d=document.createElement("div"); d.className=cls; d.innerHTML=html;
+  $("chat-log").appendChild(d); return d; }
+
+async function send(){
+  const message = $("message").value.trim(); if(!message) return;
+  addCard("<b>شما:</b> "+message);
+  const answerCard = addCard("<b>پاسخ:</b> <span class='ans'></span><div class='tools'></div><div class='cites'></div>");
+  const resp = await fetch("/api/chat",{method:"POST",headers:headers(),body:JSON.stringify({message})});
+  const reader = resp.body.getReader(); const dec = new TextDecoder(); let buf="";
+  while(true){
+    const {done,value} = await reader.read(); if(done) break;
+    buf += dec.decode(value,{stream:true});
+    const parts = buf.split("\n\n"); buf = parts.pop();
+    for(const part of parts){
+      const line = part.split("\n").find(l=>l.startsWith("data: ")); if(!line) continue;
+      const ev = JSON.parse(line.slice(6));
+      if(ev.type==="token") answerCard.querySelector(".ans").textContent += ev.text;
+      if(ev.type==="tool_end"){
+        const t=document.createElement("div"); t.className="tool";
+        t.textContent = "🔧 "+ev.tool+" → "+JSON.stringify(ev.result).slice(0,220);
+        answerCard.querySelector(".tools").appendChild(t);
+      }
+      if(ev.type==="citation"){
+        const c=ev.citation, d=document.createElement("div"); d.className="card citation";
+        d.innerHTML = `<b>[${c.label}] ${c.document_title}</b> — ${c.section_title} — صفحه ${c.page_from}
+          <span class="badge">${c.collection}</span><p class="muted">${c.snippet}…</p>`;
+        answerCard.querySelector(".cites").appendChild(d);
+      }
+      if(ev.type==="approval_required"){
+        pendingApproval = ev.approval_id;
+        $("approval-text").textContent = "موضوع تیکت: " + ev.subject;
+        $("approval-dialog").showModal();
+      }
+      if(ev.type==="done"){
+        const m=document.createElement("p"); m.className="muted ltr";
+        m.textContent = `run ${ev.run_id} · intent ${ev.intent} · ${ev.duration_ms} ms · est. $${ev.estimated_cost_usd}`;
+        answerCard.appendChild(m);
+      }
+    }
+  }
+}
+$("send").onclick = send;
+$("message").addEventListener("keydown",e=>{if(e.key==="Enter")send();});
+
+async function decide(decision){
+  const r = await fetch("/api/tools/create-ticket/approve",{method:"POST",headers:headers(),
+    body:JSON.stringify({approval_id:pendingApproval,decision})});
+  const d = await r.json(); $("approval-dialog").close();
+  addCard(decision==="approve" ? `✅ تیکت شماره ${d.ticket_id} ساخته شد.` : "❌ درخواست تیکت رد شد؛ تیکتی ساخته نشد.");
+}
+$("approve").onclick = ()=>decide("approve");
+$("reject").onclick = ()=>decide("reject");
+
+async function loadDocuments(){
+  const r = await fetch("/api/documents",{headers:headers()}); const d = await r.json();
+  $("documents-list").innerHTML = d.documents.map(x=>
+    `<div class="card"><b>${x.title}</b> <span class="badge">${x.collection}</span>
+     <span class="muted">وضعیت: ${x.status} · ${x.chunk_count} قطعه · ${x.page_count} صفحه · نسخه ${x.version}</span></div>`).join("");
+}
+$("upload").onclick = async ()=>{
+  const f = $("upload-file").files[0]; if(!f) return;
+  const fd = new FormData(); fd.append("file",f); fd.append("collection",$("upload-collection").value);
+  const r = await fetch("/api/documents",{method:"POST",headers:{"Authorization":"Bearer "+token},body:fd});
+  const d = await r.json();
+  $("upload-status").textContent = r.ok ? `نمایه شد: ${d.chunk_count} قطعه` : ("خطا: "+(d.detail||r.status));
+  loadDocuments();
+};
+
+$("run-eval").onclick = async ()=>{
+  $("eval-result").textContent = "در حال اجرا…";
+  const r = await fetch("/api/eval/run",{method:"POST",headers:headers(),body:JSON.stringify({mode:"hybrid_rerank"})});
+  const d = await r.json(); const m = d.modes;
+  const row = (label,key)=>`<tr><td>${label}</td><td>${m.vector[key]}</td><td>${m.hybrid[key]}</td><td>${m.hybrid_rerank[key]}</td></tr>`;
+  $("eval-result").innerHTML = `<table><tr><th>Metric</th><th>Vector</th><th>Hybrid</th><th>Hybrid+Rerank</th></tr>
+    ${row("Recall@6","recall_at_6")}${row("Precision@5","precision_at_5")}${row("MRR","mrr")}
+    ${row("Citation correctness","citation_correctness")}${row("Correct no-answer","correct_no_answer_rate")}
+    ${row("Unsupported rate","unsupported_rate")}${row("ACL leaks","acl_leaks")}
+    ${row("p95 latency ms","latency_p95_ms")}${row("Est. cost/query $","est_cost_per_query_usd")}</table>
+    <p class="muted">Synthetic demo data — mock LLM, hashing embeddings.</p>`;
+};
+
+async function loadMetrics(){
+  const r = await fetch("/api/metrics/summary",{headers:headers()}); const d = await r.json();
+  $("metrics-result").innerHTML = `<table>${Object.entries(d).map(([k,v])=>
+    `<tr><td>${k}</td><td>${typeof v==="object"?JSON.stringify(v):v}</td></tr>`).join("")}</table>`;
+}
+$("load-metrics").onclick = loadMetrics;
+</script>
+</body>
+</html>

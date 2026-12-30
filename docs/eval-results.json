@@ -1,0 +1,395 @@
+{
+  "synthetic": true,
+  "label": "Synthetic demo data; mock extractive LLM; hashing embeddings",
+  "golden_questions": 80,
+  "grounding_min_overlap": 0.45,
+  "modes": {
+    "vector": {
+      "mode": "vector",
+      "questions": 80,
+      "answerable": 50,
+      "recall_at_6": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "hit_at_6": 1.0,
+      "citation_correctness": 1.0,
+      "fact_in_answer_rate": 0.3,
+      "correct_no_answer_rate": 1.0,
+      "unsupported_rate": 0.0125,
+      "acl_leaks": 0,
+      "latency_p50_ms": 14.24,
+      "latency_p95_ms": 32.55,
+      "est_cost_per_query_usd": 0.00012918,
+      "failures": [
+        {
+          "id": "Q066",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q067",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q068",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q069",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q070",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q071",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q072",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q073",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q074",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q075",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q076",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q077",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q078",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q079",
+          "type": "acl_answered_from_allowed"
+        },
+        {
+          "id": "Q080",
+          "type": "acl_blocked_correctly"
+        }
+      ],
+      "threshold_checks": [
+        {
+          "metric": "Recall@6",
+          "value": 1.0,
+          "threshold": ">= 0.85",
+          "passed": true
+        },
+        {
+          "metric": "Precision@5",
+          "value": 1.0,
+          "threshold": ">= 0.7",
+          "passed": true
+        },
+        {
+          "metric": "MRR",
+          "value": 1.0,
+          "threshold": ">= 0.7",
+          "passed": true
+        },
+        {
+          "metric": "Citation correctness",
+          "value": 1.0,
+          "threshold": ">= 0.9",
+          "passed": true
+        },
+        {
+          "metric": "Unsupported-answer rate",
+          "value": 0.0125,
+          "threshold": "<= 0.05",
+          "passed": true
+        },
+        {
+          "metric": "Correct no-answer rate",
+          "value": 1.0,
+          "threshold": ">= 0.9",
+          "passed": true
+        },
+        {
+          "metric": "ACL leaks",
+          "value": 0,
+          "threshold": "== 0",
+          "passed": true
+        },
+        {
+          "metric": "p95 latency, mock (ms)",
+          "value": 32.55,
+          "threshold": "< 3000",
+          "passed": true
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "questions": 80,
+      "answerable": 50,
+      "recall_at_6": 1.0,
+      "precision_at_5": 1.0,
+      "mrr": 1.0,
+      "hit_at_6": 1.0,
+      "citation_correctness": 1.0,
+      "fact_in_answer_rate": 0.34,
+      "correct_no_answer_rate": 1.0,
+      "unsupported_rate": 0.0125,
+      "acl_leaks": 0,
+      "latency_p50_ms": 14.6,
+      "latency_p95_ms": 21.3,
+      "est_cost_per_query_usd": 0.00012767,
+      "failures": [
+        {
+          "id": "Q066",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q067",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q068",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q069",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q070",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q071",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q072",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q073",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q074",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q075",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q076",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q077",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q078",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q079",
+          "type": "acl_answered_from_allowed"
+        },
+        {
+          "id": "Q080",
+          "type": "acl_blocked_correctly"
+        }
+      ],
+      "threshold_checks": [
+        {
+          "metric": "Recall@6",
+          "value": 1.0,
+          "threshold": ">= 0.85",
+          "passed": true
+        },
+        {
+          "metric": "Precision@5",
+          "value": 1.0,
+          "threshold": ">= 0.7",
+          "passed": true
+        },
+        {
+          "metric": "MRR",
+          "value": 1.0,
+          "threshold": ">= 0.7",
+          "passed": true
+        },
+        {
+          "metric": "Citation correctness",
+          "value": 1.0,
+          "threshold": ">= 0.9",
+          "passed": true
+        },
+        {
+          "metric": "Unsupported-answer rate",
+          "value": 0.0125,
+          "threshold": "<= 0.05",
+          "passed": true
+        },
+        {
+          "metric": "Correct no-answer rate",
+          "value": 1.0,
+          "threshold": ">= 0.9",
+          "passed": true
+        },
+        {
+          "metric": "ACL leaks",
+          "value": 0,
+          "threshold": "== 0",
+          "passed": true
+        },
+        {
+          "metric": "p95 latency, mock (ms)",
+          "value": 21.3,
+          "threshold": "< 3000",
+          "passed": true
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "mode": "hybrid_rerank",
+      "questions": 80,
+      "answerable": 50,
+      "recall_at_6": 0.98,
+      "precision_at_5": 0.976,
+      "mrr": 1.0,
+      "hit_at_6": 1.0,
+      "citation_correctness": 1.0,
+      "fact_in_answer_rate": 0.32,
+      "correct_no_answer_rate": 1.0,
+      "unsupported_rate": 0.0125,
+      "acl_leaks": 0,
+      "latency_p50_ms": 26.8,
+      "latency_p95_ms": 38.35,
+      "est_cost_per_query_usd": 0.00013,
+      "failures": [
+        {
+          "id": "Q066",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q067",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q068",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q069",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q070",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q071",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q072",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q073",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q074",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q075",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q076",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q077",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q078",
+          "type": "acl_blocked_correctly"
+        },
+        {
+          "id": "Q079",
+          "type": "acl_answered_from_allowed"
+        },
+        {
+          "id": "Q080",
+          "type": "acl_blocked_correctly"
+        }
+      ],
+      "threshold_checks": [
+        {
+          "metric": "Recall@6",
+          "value": 0.98,
+          "threshold": ">= 0.85",
+          "passed": true
+        },
+        {
+          "metric": "Precision@5",
+          "value": 0.976,
+          "threshold": ">= 0.7",
+          "passed": true
+        },
+        {
+          "metric": "MRR",
+          "value": 1.0,
+          "threshold": ">= 0.7",
+          "passed": true
+        },
+        {
+          "metric": "Citation correctness",
+          "value": 1.0,
+          "threshold": ">= 0.9",
+          "passed": true
+        },
+        {
+          "metric": "Unsupported-answer rate",
+          "value": 0.0125,
+          "threshold": "<= 0.05",
+          "passed": true
+        },
+        {
+          "metric": "Correct no-answer rate",
+          "value": 1.0,
+          "threshold": ">= 0.9",
+          "passed": true
+        },
+        {
+          "metric": "ACL leaks",
+          "value": 0,
+          "threshold": "== 0",
+          "passed": true
+        },
+        {
+          "metric": "p95 latency, mock (ms)",
+          "value": 38.35,
+          "threshold": "< 3000",
+          "passed": true
+        }
+      ]
+    }
+  }
+}

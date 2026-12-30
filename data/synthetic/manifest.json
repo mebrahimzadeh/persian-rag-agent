@@ -1,0 +1,526 @@
+{
+  "synthetic": true,
+  "seed": 42,
+  "documents": [
+    {
+      "slug": "annual-leave",
+      "title": "آیین‌نامه مرخصی سالانه",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "annual-leave.md",
+      "sections": [
+        "شرایط استفاده از مرخصی سالانه",
+        "مهلت ثبت درخواست مرخصی سالانه",
+        "مانده مرخصی سالانه و انتقال آن",
+        "مرخصی سالانه در دوره آزمایشی"
+      ]
+    },
+    {
+      "slug": "remote-work",
+      "title": "آیین‌نامه دورکاری",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "remote-work.md",
+      "sections": [
+        "شرایط دورکاری هفتگی",
+        "تجهیزات دورکاری و هزینه اینترنت",
+        "ارزیابی عملکرد در دورکاری",
+        "لغو مجوز دورکاری"
+      ]
+    },
+    {
+      "slug": "domestic-travel",
+      "title": "آیین‌نامه سفر کاری داخلی",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "domestic-travel.md",
+      "sections": [
+        "مجوز سفر کاری داخلی",
+        "سقف هزینه اقامت سفر کاری",
+        "گزارش هزینه سفر کاری",
+        "پیش‌پرداخت سفر کاری"
+      ]
+    },
+    {
+      "slug": "training",
+      "title": "آیین‌نامه آموزش ضمن خدمت",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "training.md",
+      "sections": [
+        "بودجه آموزش ضمن خدمت",
+        "انتخاب دوره آموزش ضمن خدمت",
+        "تعهد خدمت پس از آموزش",
+        "گواهی پایان دوره آموزشی"
+      ]
+    },
+    {
+      "slug": "performance-review",
+      "title": "آیین‌نامه ارزیابی عملکرد",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "performance-review.md",
+      "sections": [
+        "چرخه ارزیابی عملکرد سالانه",
+        "شاخص‌های ارزیابی عملکرد تیمی",
+        "جلسه بازخورد ارزیابی عملکرد",
+        "اعتراض به نتیجه ارزیابی عملکرد"
+      ]
+    },
+    {
+      "slug": "attendance",
+      "title": "آیین‌نامه حضور و غیاب",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "attendance.md",
+      "sections": [
+        "ثبت ورود و خروج با کارت",
+        "تأخیر مجاز ماهانه",
+        "غیبت بدون اطلاع قبلی",
+        "شیفت شب و فوق‌العاده آن"
+      ]
+    },
+    {
+      "slug": "probation-contract",
+      "title": "قرارداد کار آزمایشی",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "probation-contract.md",
+      "sections": [
+        "مدت قرارداد آزمایشی",
+        "تمدید قرارداد آزمایشی",
+        "خاتمه قرارداد در دوره آزمایشی",
+        "حقوق دوره آزمایشی"
+      ]
+    },
+    {
+      "slug": "supplementary-insurance",
+      "title": "بیمه تکمیلی کارکنان",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "supplementary-insurance.md",
+      "sections": [
+        "پوشش بیمه تکمیلی درمانی",
+        "سقف تعهدات بیمه تکمیلی",
+        "ثبت نام بیمه تکمیلی خانواده",
+        "فرانشیز بیمه تکمیلی"
+      ]
+    },
+    {
+      "slug": "org-loan",
+      "title": "وام سازمانی کارکنان",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "org-loan.md",
+      "sections": [
+        "شرایط دریافت وام سازمانی",
+        "سقف مبلغ وام سازمانی",
+        "بازپرداخت اقساط وام سازمانی",
+        "ضامن وام سازمانی"
+      ]
+    },
+    {
+      "slug": "disciplinary",
+      "title": "آیین‌نامه انضباطی",
+      "collection": "public-internal",
+      "category": "policy",
+      "filename": "disciplinary.md",
+      "sections": [
+        "تخلفات انضباطی درجه یک",
+        "کمیته انضباطی و رسیدگی",
+        "تذکر کتبی انضباطی",
+        "تجدیدنظر در رأی انضباطی"
+      ]
+    },
+    {
+      "slug": "module-projects",
+      "title": "راهنمای ماژول مدیریت پروژه",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-projects.md",
+      "sections": [
+        "ایجاد پروژه جدید در سامانه",
+        "تخصیص وظیفه به اعضای پروژه",
+        "نمودار گانت پروژه",
+        "بستن و بایگانی پروژه"
+      ]
+    },
+    {
+      "slug": "module-invoicing",
+      "title": "راهنمای ماژول صورتحساب",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-invoicing.md",
+      "sections": [
+        "صدور صورتحساب فروش",
+        "اصلاح صورتحساب صادرشده",
+        "چاپ صورتحساب با قالب رسمی",
+        "پیگیری وصول صورتحساب"
+      ]
+    },
+    {
+      "slug": "module-warehouse",
+      "title": "راهنمای ماژول انبارداری",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-warehouse.md",
+      "sections": [
+        "ثبت رسید انبار کالا",
+        "خروج کالا از انبار",
+        "انبارگردانی دوره‌ای",
+        "حداقل موجودی انبار"
+      ]
+    },
+    {
+      "slug": "module-crm",
+      "title": "راهنمای ماژول مدیریت مشتریان",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-crm.md",
+      "sections": [
+        "ثبت مشتری سازمانی جدید",
+        "دسته‌بندی مشتریان بر اساس ارزش",
+        "تاریخچه تماس با مشتری",
+        "انتقال مشتری بین کارشناسان"
+      ]
+    },
+    {
+      "slug": "module-reports",
+      "title": "راهنمای ماژول گزارش‌گیری",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-reports.md",
+      "sections": [
+        "ساخت گزارش سفارشی",
+        "زمان‌بندی ارسال گزارش",
+        "خروجی اکسل گزارش‌ها",
+        "داشبورد شاخص‌های کلیدی"
+      ]
+    },
+    {
+      "slug": "module-workflow",
+      "title": "راهنمای ماژول گردش کار",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-workflow.md",
+      "sections": [
+        "تعریف گردش کار تأیید",
+        "مراحل تأیید سند در گردش کار",
+        "جایگزین تأییدکننده در گردش کار",
+        "گزارش تأخیر گردش کار"
+      ]
+    },
+    {
+      "slug": "module-documents",
+      "title": "راهنمای ماژول مدیریت اسناد",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-documents.md",
+      "sections": [
+        "بارگذاری سند در مخزن اسناد",
+        "نسخه‌بندی اسناد سازمانی",
+        "دسترسی اشتراکی به سند",
+        "جست‌وجوی پیشرفته اسناد"
+      ]
+    },
+    {
+      "slug": "module-payroll",
+      "title": "راهنمای ماژول حقوق و دستمزد",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-payroll.md",
+      "sections": [
+        "محاسبه حقوق ماهانه",
+        "کسورات حقوق و مزایا",
+        "فیش حقوقی آنلاین",
+        "تسویه حساب پایان خدمت"
+      ]
+    },
+    {
+      "slug": "module-support",
+      "title": "راهنمای ماژول پشتیبانی مشتری",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "module-support.md",
+      "sections": [
+        "ثبت تیکت پشتیبانی توسط مشتری",
+        "اولویت‌بندی تیکت‌های پشتیبانی",
+        "پاسخ آماده در پشتیبانی",
+        "بستن تیکت و نظرسنجی رضایت"
+      ]
+    },
+    {
+      "slug": "system-settings",
+      "title": "راهنمای تنظیمات سامانه",
+      "collection": "public-internal",
+      "category": "product",
+      "filename": "system-settings.md",
+      "sections": [
+        "مدیریت کاربران و نقش‌ها",
+        "پشتیبان‌گیری از داده‌های سامانه",
+        "تنظیمات اعلان ایمیلی",
+        "ورود دومرحله‌ای کاربران"
+      ]
+    },
+    {
+      "slug": "service-outage",
+      "title": "دستورالعمل رسیدگی به قطعی سرویس",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "service-outage.md",
+      "sections": [
+        "تشخیص قطعی سرویس اصلی",
+        "اطلاع‌رسانی قطعی به مشتریان",
+        "بازگشت سرویس پس از قطعی",
+        "گزارش پس از حادثه قطعی"
+      ]
+    },
+    {
+      "slug": "password-reset",
+      "title": "دستورالعمل بازنشانی رمز عبور مشتری",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "password-reset.md",
+      "sections": [
+        "احراز هویت برای بازنشانی رمز",
+        "لینک بازنشانی رمز عبور",
+        "قفل شدن حساب پس از تلاش ناموفق",
+        "رمز موقت یک‌بارمصرف"
+      ]
+    },
+    {
+      "slug": "payment-errors",
+      "title": "دستورالعمل خطای پرداخت آنلاین",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "payment-errors.md",
+      "sections": [
+        "بررسی تراکنش ناموفق پرداخت",
+        "بازگشت وجه تراکنش ناموفق",
+        "مغایرت درگاه پرداخت",
+        "رسید پرداخت ناموفق"
+      ]
+    },
+    {
+      "slug": "peak-slowness",
+      "title": "دستورالعمل کندی سامانه در ساعات اوج",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "peak-slowness.md",
+      "sections": [
+        "پایش کندی سامانه",
+        "افزایش ظرفیت سرور در اوج مصرف",
+        "کش کردن گزارش‌های سنگین",
+        "محدودیت نرخ درخواست‌ها"
+      ]
+    },
+    {
+      "slug": "data-migration",
+      "title": "دستورالعمل مهاجرت داده مشتری",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "data-migration.md",
+      "sections": [
+        "برنامه‌ریزی مهاجرت داده",
+        "اعتبارسنجی داده پس از مهاجرت",
+        "بازگشت از مهاجرت ناموفق",
+        "زمان‌بندی پنجره مهاجرت"
+      ]
+    },
+    {
+      "slug": "phone-support",
+      "title": "دستورالعمل پشتیبانی تلفنی",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "phone-support.md",
+      "sections": [
+        "صف انتظار تماس پشتیبانی",
+        "ضبط مکالمات پشتیبانی",
+        "انتقال تماس به کارشناس ارشد",
+        "شاخص پاسخ‌گویی تلفنی"
+      ]
+    },
+    {
+      "slug": "version-update",
+      "title": "دستورالعمل به‌روزرسانی نسخه سامانه",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "version-update.md",
+      "sections": [
+        "اطلاع‌رسانی به‌روزرسانی نسخه",
+        "آزمایش نسخه در محیط آزمایشی",
+        "بازگشت به نسخه قبلی",
+        "یادداشت انتشار نسخه"
+      ]
+    },
+    {
+      "slug": "account-security",
+      "title": "دستورالعمل امنیت حساب مشتری",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "account-security.md",
+      "sections": [
+        "شناسایی ورود مشکوک به حساب",
+        "مسدودسازی موقت حساب مشکوک",
+        "گزارش فعالیت حساب مشتری",
+        "تغییر ایمیل حساب مشتری"
+      ]
+    },
+    {
+      "slug": "integration-api",
+      "title": "دستورالعمل یکپارچه‌سازی با سیستم مشتری",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "integration-api.md",
+      "sections": [
+        "کلید API یکپارچه‌سازی",
+        "وب‌هوک رویدادهای سامانه",
+        "محدودیت فراخوانی API",
+        "خطای احراز هویت API"
+      ]
+    },
+    {
+      "slug": "support-sla",
+      "title": "توافق‌نامه سطح خدمات پشتیبانی",
+      "collection": "support-only",
+      "category": "support",
+      "filename": "support-sla.md",
+      "sections": [
+        "زمان پاسخ‌گویی بر اساس اولویت",
+        "جبران خسارت نقض SLA",
+        "گزارش ماهانه SLA",
+        "استثناهای SLA"
+      ]
+    },
+    {
+      "slug": "annual-budget",
+      "title": "سند بودجه سالانه شرکت",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "annual-budget.md",
+      "sections": [
+        "تدوین بودجه سالانه واحدها",
+        "تصویب بودجه در هیئت‌مدیره",
+        "اصلاح بودجه میان‌سال",
+        "انحراف بودجه و گزارش آن"
+      ]
+    },
+    {
+      "slug": "supplier-contracts",
+      "title": "قراردادهای تأمین‌کنندگان",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "supplier-contracts.md",
+      "sections": [
+        "انعقاد قرارداد تأمین‌کننده",
+        "جریمه تأخیر تأمین‌کننده",
+        "تمدید قرارداد تأمین",
+        "ارزیابی عملکرد تأمین‌کننده"
+      ]
+    },
+    {
+      "slug": "vat",
+      "title": "مالیات بر ارزش افزوده",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "vat.md",
+      "sections": [
+        "اظهارنامه مالیات بر ارزش افزوده",
+        "اعتبار مالیاتی خریدها",
+        "جریمه تأخیر اظهارنامه مالیاتی",
+        "معافیت‌های مالیاتی"
+      ]
+    },
+    {
+      "slug": "internal-audit",
+      "title": "حسابرسی داخلی",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "internal-audit.md",
+      "sections": [
+        "برنامه سالانه حسابرسی داخلی",
+        "یافته‌های حسابرسی داخلی",
+        "پیگیری اصلاح یافته‌های حسابرسی",
+        "استقلال حسابرس داخلی"
+      ]
+    },
+    {
+      "slug": "contractor-payments",
+      "title": "پرداخت به پیمانکاران",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "contractor-payments.md",
+      "sections": [
+        "صورت‌وضعیت پیمانکار",
+        "کسورات حسن انجام کار پیمانکار",
+        "پیش‌پرداخت قرارداد پیمانکاری",
+        "تحویل موقت پروژه پیمانکاری"
+      ]
+    },
+    {
+      "slug": "doubtful-debts",
+      "title": "ذخیره مطالبات مشکوک",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "doubtful-debts.md",
+      "sections": [
+        "شناسایی مطالبات مشکوک‌الوصول",
+        "درصد ذخیره مطالبات",
+        "وصول مطالبات معوق",
+        "سوخت مطالبات لاوصول"
+      ]
+    },
+    {
+      "slug": "legal-claims",
+      "title": "دعاوی حقوقی شرکت",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "legal-claims.md",
+      "sections": [
+        "ثبت دعوای حقوقی جدید",
+        "هزینه دادرسی دعاوی",
+        "صلح و سازش در دعاوی",
+        "وکیل خارجی شرکت"
+      ]
+    },
+    {
+      "slug": "short-term-investment",
+      "title": "سرمایه‌گذاری کوتاه‌مدت",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "short-term-investment.md",
+      "sections": [
+        "سیاست سرمایه‌گذاری وجوه مازاد",
+        "سقف سرمایه‌گذاری در سپرده بانکی",
+        "گزارش بازده سرمایه‌گذاری",
+        "ریسک سرمایه‌گذاری کوتاه‌مدت"
+      ]
+    },
+    {
+      "slug": "executive-pay",
+      "title": "حقوق مدیران ارشد",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "executive-pay.md",
+      "sections": [
+        "ساختار حقوق مدیران ارشد",
+        "پاداش عملکرد مدیران ارشد",
+        "مزایای غیرنقدی مدیران",
+        "افشای حقوق مدیران در گزارش سالانه"
+      ]
+    },
+    {
+      "slug": "financial-controls",
+      "title": "کنترل داخلی مالی",
+      "collection": "finance-restricted",
+      "category": "finance",
+      "filename": "financial-controls.md",
+      "sections": [
+        "تفکیک وظایف مالی",
+        "تأیید پرداخت‌های بالای سقف",
+        "تطبیق بانکی ماهانه",
+        "دسترسی به سیستم مالی"
+      ]
+    }
+  ]
+}
